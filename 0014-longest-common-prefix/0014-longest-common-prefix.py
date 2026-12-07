@@ -4,10 +4,17 @@ class Solution(object):
         :type strs: List[str]
         :rtype: str
         """
-        ans=""
-        for i in range(len(strs[0])):
-            for s in strs:
-                if i==len(s) or s[i]!=strs[0][i]:
-                    return ans
-            ans+=strs[0][i]
-        return ans
+        target=strs[0]
+        l=[]
+        for i in target:
+            l.append(i)
+            ch="".join(l)
+            flag=1
+            for j in range(1,len(strs)):
+                if not strs[j].startswith(ch):
+                    flag=0
+                    break
+            if flag==0:
+                l.pop()
+                return "".join(l)
+        return "".join(l)
