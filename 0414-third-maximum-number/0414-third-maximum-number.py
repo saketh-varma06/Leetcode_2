@@ -1,12 +1,19 @@
 class Solution(object):
     def thirdMax(self, nums):
-        s=set(nums)
-
-        if len(s)<3:
-            return max(s)
-        else:
-            for i in range(3):
-                m=max(s)
-                s.remove(m)
-            return m
-        
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+        nums=set(nums)
+        if len(nums)<3:
+            return max(nums)
+        n=3
+        maxi=float('inf')
+        while(n>0):
+            temp=float('-inf')
+            for i in nums:
+                if i<maxi:
+                    temp=max(temp,i)
+            maxi=temp
+            n-=1
+        return maxi
