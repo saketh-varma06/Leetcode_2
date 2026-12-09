@@ -9,7 +9,6 @@ class Solution:
                 if nums[l]==0:
                     zero-=1
                 l+=1
-            if zero<=k:
-                max_zero=max(max_zero,r-l+1)
+            max_zero=max(max_zero,r-l+1)
             r+=1
         return max_zero
