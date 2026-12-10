@@ -1,13 +1,14 @@
 class Solution:
     def removeDuplicates(self, nums: list[int]) -> int:
-        d={}
-        for num in nums:
-            d[num]=d.get(num,0)+1
-        i=0
-        while i<len(nums):
-            if d[nums[i]]>2:
-                d[nums[i]]-=1
-                nums.pop(i)
+        if len(nums)<=2:
+            return len(nums)
+        i,cnt=1,1
+        for j in range(1,len(nums)):
+            if nums[j]==nums[j-1]:
+                cnt+=1
             else:
+                cnt=1
+            if cnt<=2:
+                nums[i]=nums[j]
                 i+=1
-        return len(nums)
+        return i
