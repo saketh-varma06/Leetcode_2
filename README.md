@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/saketh-varma06/Leetcode_2/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1528-shuffle-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/1528-shuffle-string) |
 | [1816-truncate-sentence](https://github.com/saketh-varma06/Leetcode_2/tree/master/1816-truncate-sentence) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/saketh-varma06/Leetcode_2/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2073-time-needed-to-buy-tickets](https://github.com/saketh-varma06/Leetcode_2/tree/master/2073-time-needed-to-buy-tickets) |
 | [2256-minimum-average-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/2295-replace-elements-in-an-array) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/saketh-varma06/Leetcode_2/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1816-truncate-sentence](https://github.com/saketh-varma06/Leetcode_2/tree/master/1816-truncate-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/saketh-varma06/Leetcode_2/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/saketh-varma06/Leetcode_2/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2299-strong-password-checker-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/2299-strong-password-checker-ii) |
