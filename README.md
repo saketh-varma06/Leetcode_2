@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0387-first-unique-character-in-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/saketh-varma06/Leetcode_2/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/saketh-varma06/Leetcode_2/tree/master/0904-fruit-into-baskets) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/saketh-varma06/Leetcode_2/tree/master/0136-single-number) |
+| [0389-find-the-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/saketh-varma06/Leetcode_2/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/saketh-varma06/Leetcode_2/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Matrix
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/saketh-varma06/Leetcode_2/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/saketh-varma06/Leetcode_2/tree/master/0424-longest-repeating-character-replacement) |
 | [0796-rotate-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -312,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/saketh-varma06/Leetcode_2/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/saketh-varma06/Leetcode_2/tree/master/0075-sort-colors) |
+| [0389-find-the-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/saketh-varma06/Leetcode_2/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/0977-squares-of-a-sorted-array) |
