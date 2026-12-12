@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2299-strong-password-checker-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/2299-strong-password-checker-ii) |
 | [2409-count-days-spent-together](https://github.com/saketh-varma06/Leetcode_2/tree/master/2409-count-days-spent-together) |
+| [2490-circular-sentence](https://github.com/saketh-varma06/Leetcode_2/tree/master/2490-circular-sentence) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3110-score-of-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/3110-score-of-a-string) |
 | [3210-find-the-encrypted-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/3210-find-the-encrypted-string) |
