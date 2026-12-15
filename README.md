@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/saketh-varma06/Leetcode_2/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/saketh-varma06/Leetcode_2/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0206-reverse-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/saketh-varma06/Leetcode_2/tree/master/0203-remove-linked-list-elements) |
+| [0206-reverse-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0876-middle-of-the-linked-list) |
 ## Queue
 |  |
