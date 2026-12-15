@@ -410,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0021-merge-two-sorted-lists) |
+| [0092-reverse-linked-list-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0092-reverse-linked-list-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
