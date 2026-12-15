@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/saketh-varma06/Leetcode_2/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 ## Tree
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 ## Queue
 |  |
