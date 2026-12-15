@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/saketh-varma06/Leetcode_2/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/saketh-varma06/Leetcode_2/tree/master/0145-binary-tree-postorder-traversal) |
+| [0234-palindrome-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/saketh-varma06/Leetcode_2/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/saketh-varma06/Leetcode_2/tree/master/0946-validate-stack-sequences) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/saketh-varma06/Leetcode_2/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0234-palindrome-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0234-palindrome-linked-list) |
 | [0443-string-compression](https://github.com/saketh-varma06/Leetcode_2/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/0977-squares-of-a-sorted-array) |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/saketh-varma06/Leetcode_2/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Queue
