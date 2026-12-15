@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0387-first-unique-character-in-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/saketh-varma06/Leetcode_2/tree/master/0424-longest-repeating-character-replacement) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/saketh-varma06/Leetcode_2/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/saketh-varma06/Leetcode_2/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0876-middle-of-the-linked-list) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0143-reorder-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/saketh-varma06/Leetcode_2/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0876-middle-of-the-linked-list) |
 ## Queue
 |  |
