@@ -3,19 +3,19 @@
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-class Solution:
-    def swapPairs(self, head: ListNode | None) -> ListNode | None:
-        if not head or not head.next:
-            return head
-        dummy=ListNode(0)
+class Solution(object):
+    def swapPairs(self, head):
+        dummy = ListNode(None)
         dummy.next=head
-        temp=head
         prev=dummy
-        while temp and temp.next:
-            fast=temp.next
-            temp.next=fast.next
-            fast.next=temp
-            prev.next=fast
-            prev=temp
-            temp=temp.next
+
+        while prev.next and prev.next.next:
+            first = prev.next
+            second = prev.next.next
+            nextnode=second.next
+
+            second.next=first
+            first.next=nextnode
+            prev.next=second
+            prev=first
         return dummy.next
