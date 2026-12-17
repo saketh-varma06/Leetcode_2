@@ -8,7 +8,7 @@ class MinStack:
         if not self.minstack:
             self.minstack.append(value)
         else:
-            val=min(self.minstack[-1],self.st[-1])
+            val=min(self.minstack[-1],value)
             self.minstack.append(val)        
     def pop(self) -> None:
         self.st.pop()
