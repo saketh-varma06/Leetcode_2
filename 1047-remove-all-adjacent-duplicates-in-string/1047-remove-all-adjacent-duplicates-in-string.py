@@ -2,9 +2,8 @@ class Solution:
     def removeDuplicates(self, s: str) -> str:
         st=[]
         for i in range(len(s)):
-            while st and st[-1]==s[i]:
+            if st and st[-1]==s[i]:
                 st.pop()
-                break
-            else:
-                st.append(s[i])
+                continue
+            st.append(s[i])
         return "".join(st)
