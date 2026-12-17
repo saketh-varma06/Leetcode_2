@@ -7,7 +7,7 @@ class Solution:
             idx+=1
             st.append(i)
             if st[-1]==ch:
-                st=list(reversed(st))
+                st=st[::-1]
                 flag=True
                 break
         if not flag:
