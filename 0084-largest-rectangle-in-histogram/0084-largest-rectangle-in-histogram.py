@@ -10,13 +10,13 @@ class Solution:
             if st:
                 nse[i]=st[-1]
             st.append(i)
-        st1=[]
+        st=[]
         for i in range(n):
-            while st1 and heights[st1[-1]]>=heights[i]:
-                st1.pop()
-            if st1:
-                pse[i]=st1[-1]
-            st1.append(i)
+            while st and heights[st[-1]]>=heights[i]:
+                st.pop()
+            if st:
+                pse[i]=st[-1]
+            st.append(i)
         ans=0
         for i in range(n):
             width=nse[i]-pse[i]-1
