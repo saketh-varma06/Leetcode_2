@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/saketh-varma06/Leetcode_2/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/saketh-varma06/Leetcode_2/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/saketh-varma06/Leetcode_2/tree/master/0724-find-pivot-index) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/saketh-varma06/Leetcode_2/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/saketh-varma06/Leetcode_2/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/saketh-varma06/Leetcode_2/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/saketh-varma06/Leetcode_2/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/saketh-varma06/Leetcode_2/tree/master/0946-validate-stack-sequences) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/saketh-varma06/Leetcode_2/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/saketh-varma06/Leetcode_2/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Sliding Window
