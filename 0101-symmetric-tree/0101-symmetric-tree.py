@@ -8,12 +8,12 @@ class Solution:
     def isSymmetric(self, root: TreeNode | None) -> bool:
         if not root:
             return True
-        return self.check(root.left,root.right)
-    def check(self,left,right):
-        if not left and not right:
-            return True
-        if not left or not right:
-            return False
-        if left.val!=right.val:
-            return False
-        return self.check(left.left,right.right) and self.check(left.right,right.left)
+        def ismirror(p,q):
+            if not p and not q:
+                return True
+            if not p or not q:   
+                return False
+            if p.val!=q.val:
+                return False
+            return ismirror(p.left,q.right) and ismirror(p.right,q.left)
+        return ismirror(root.left,root.right)
