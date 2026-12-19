@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/saketh-varma06/Leetcode_2/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/saketh-varma06/Leetcode_2/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/saketh-varma06/Leetcode_2/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/saketh-varma06/Leetcode_2/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/saketh-varma06/Leetcode_2/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/saketh-varma06/Leetcode_2/tree/master/0136-single-number) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/saketh-varma06/Leetcode_2/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/saketh-varma06/Leetcode_2/tree/master/0136-single-number) |
 | [0389-find-the-difference](https://github.com/saketh-varma06/Leetcode_2/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/saketh-varma06/Leetcode_2/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -428,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0077-combinations](https://github.com/saketh-varma06/Leetcode_2/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/saketh-varma06/Leetcode_2/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0113-path-sum-ii) |
 ## Graph Theory
 |  |
