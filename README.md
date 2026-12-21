@@ -333,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/saketh-varma06/Leetcode_2/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/saketh-varma06/Leetcode_2/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/saketh-varma06/Leetcode_2/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/saketh-varma06/Leetcode_2/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saketh-varma06/Leetcode_2/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/saketh-varma06/Leetcode_2/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/saketh-varma06/Leetcode_2/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/saketh-varma06/Leetcode_2/tree/master/0404-sum-of-left-leaves) |
+| [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/saketh-varma06/Leetcode_2/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saketh-varma06/Leetcode_2/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search
@@ -447,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/saketh-varma06/Leetcode_2/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/saketh-varma06/Leetcode_2/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saketh-varma06/Leetcode_2/tree/master/1971-find-if-path-exists-in-graph) |
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/saketh-varma06/Leetcode_2/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saketh-varma06/Leetcode_2/tree/master/1971-find-if-path-exists-in-graph) |
 ## String Matching
 |  |
