@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/saketh-varma06/Leetcode_2/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/saketh-varma06/Leetcode_2/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/0643-maximum-average-subarray-i) |
+| [0695-max-area-of-island](https://github.com/saketh-varma06/Leetcode_2/tree/master/0695-max-area-of-island) |
 | [0724-find-pivot-index](https://github.com/saketh-varma06/Leetcode_2/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/saketh-varma06/Leetcode_2/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/saketh-varma06/Leetcode_2/tree/master/0739-daily-temperatures) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/saketh-varma06/Leetcode_2/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/saketh-varma06/Leetcode_2/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/saketh-varma06/Leetcode_2/tree/master/0289-game-of-life) |
+| [0695-max-area-of-island](https://github.com/saketh-varma06/Leetcode_2/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/saketh-varma06/Leetcode_2/tree/master/0733-flood-fill) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saketh-varma06/Leetcode_2/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Simulation
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/saketh-varma06/Leetcode_2/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/saketh-varma06/Leetcode_2/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/saketh-varma06/Leetcode_2/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/saketh-varma06/Leetcode_2/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/saketh-varma06/Leetcode_2/tree/master/0841-keys-and-rooms) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/saketh-varma06/Leetcode_2/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -379,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/saketh-varma06/Leetcode_2/tree/master/0207-course-schedule) |
 | [0404-sum-of-left-leaves](https://github.com/saketh-varma06/Leetcode_2/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/saketh-varma06/Leetcode_2/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/saketh-varma06/Leetcode_2/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/saketh-varma06/Leetcode_2/tree/master/0841-keys-and-rooms) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/saketh-varma06/Leetcode_2/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
@@ -473,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/saketh-varma06/Leetcode_2/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/saketh-varma06/Leetcode_2/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/saketh-varma06/Leetcode_2/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saketh-varma06/Leetcode_2/tree/master/1971-find-if-path-exists-in-graph) |
 ## String Matching
 |  |
