@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/saketh-varma06/Leetcode_2/tree/master/0605-can-place-flowers) |
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/saketh-varma06/Leetcode_2/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/saketh-varma06/Leetcode_2/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/saketh-varma06/Leetcode_2/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/saketh-varma06/Leetcode_2/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Array
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/2295-replace-elements-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/saketh-varma06/Leetcode_2/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/saketh-varma06/Leetcode_2/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/2710-remove-trailing-zeros-from-a-string) |
 | [3110-score-of-a-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/3110-score-of-a-string) |
 | [3210-find-the-encrypted-string](https://github.com/saketh-varma06/Leetcode_2/tree/master/3210-find-the-encrypted-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -397,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/saketh-varma06/Leetcode_2/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/saketh-varma06/Leetcode_2/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/saketh-varma06/Leetcode_2/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -516,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/saketh-varma06/Leetcode_2/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/saketh-varma06/Leetcode_2/tree/master/1512-number-of-good-pairs) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/saketh-varma06/Leetcode_2/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
