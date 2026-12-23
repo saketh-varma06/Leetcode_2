@@ -1,8 +1,6 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
-        dp=[]
-        for i in range(n+1):
-            dp.insert(i,-1)
+        dp=[-1]*(n+1)
         return self.calculate(n,dp)
     def calculate(self,n,dp):
         if n<0:
